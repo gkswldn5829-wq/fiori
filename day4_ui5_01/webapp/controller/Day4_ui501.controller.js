@@ -13,9 +13,9 @@ sap.ui.define([
             var aNumber = [10, 20, 30, 40, 50], t
             let matchFound = 0;
             t = Number(this.getView().byId("text").getValue());
-            for (let a of aNumber) {
-                if (a == t) {
-                    matchFound = true;
+            for (let a in aNumber) {
+                if (t == aNumber[a]) {
+                    matchFound = 1;
                     break;
                 }
             }
@@ -26,14 +26,16 @@ sap.ui.define([
             }
         },
         Sum() {
-            let v = 0, q, b
+            let q, result =0;
             q = Number(this.getView().byId("Q").getValue());
             var vData = [10, 20, 30, 40, 50]
             for (let a of vData) {
-                b = q + a
+                result += a;
             }
-            this.getView().byId("result").setValue(b);
+            result += q;
+            this.getView().byId("result").setValue(result);
         },
+
         cont_check() {
             let i = 0
             while (i < 21) {
@@ -43,18 +45,19 @@ sap.ui.define([
                 i++
             }
         },
+        
         Continue() {
-            let k = 0
+            let k = 1
             while (k < 21) {
                 if (k == 2 || k == 5 || k == 12 || k == 17) {
                     k++;
                     continue;
-                    console.log("wwww");
                 }
                 console.log(k)
                 k++
             }
         },
+        
         onChange(live){
             let record
             record =live.getParameters("value").value;
@@ -68,9 +71,11 @@ sap.ui.define([
             vVal=this.getView().byId("aval1").getValue();
             
             //appen to array, 전역함수 호출
-            aArray.apeend(vVal);
+            aArray.push(vVal);
             console.log(aArray);
+            this.getView().byId("aval2").setValue(aArray);
         },
+        
         onShift(){
             aArray.shift();
             console.log()

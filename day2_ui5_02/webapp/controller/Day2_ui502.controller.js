@@ -73,8 +73,6 @@ sap.ui.define([
             //     console.log("-----------------------------")
             // }
 
-
-
         },
         vPress() {
             let vh1, vv2, vvarea;
@@ -83,7 +81,6 @@ sap.ui.define([
             let result = vh1 * vv2
             this.getView().byId("area").setValue(result);
             MessageToast.show(result);
-            console.log("vPress");
         },
 
         gugu() {
@@ -99,13 +96,17 @@ sap.ui.define([
 
                 }
             }
+        },
+        jaja(){
+            for(let i=2; i<=9;i++){
+                if(i%2==1){
+                    for(let j=1;j<=9;j++){
+                        console.log(i+"x"+j+"="+i*j)
+                    }
+                    console.log("--------------------")
+                }
+            }
         }
-
-
-
-
-
-
 
     });
 });

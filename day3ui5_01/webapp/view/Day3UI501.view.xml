@@ -15,8 +15,7 @@
                 <Button text="second" type="Default" press="onDo()"/>
             </HBox>
             <HBox>
-                <Input id ="any" width="300px"/>
-                <Button id="btrl" text="Button" icon="" press="onChange()"/>
+                <Button id="btrl" text="Button" icon="" width="200px" press="onChange()"/>
             </HBox>
         </VBox>
     </Page>

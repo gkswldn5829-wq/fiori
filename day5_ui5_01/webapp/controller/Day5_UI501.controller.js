@@ -12,17 +12,17 @@ sap.ui.define([
         },
         vCreat(){
             let C 
-            C = this.getView().byId("input").getValue();
-                    aData.push(C)
-                this.getView().byId("input2").setValue(aData);
-                    console.log(aData);   
+            C = this.getView().byId("input").getValue(); //뷰의 인풋으로 부터 컨트롤러에 값을 가져옴
+                    aData.push(C) //배열에 입력받은 값을 추가함
+                this.getView().byId("input2").setValue(aData); //푸쉬 받은 배열을 인풋2에 호출해서 나타냄
+                    console.log(aData);
         },
         vDelete(){
             let D
             D = this.getView().byId("input").getValue();
             
                 for(let dd in aData){ //for문으로 aData의 인덱스를 순회
-                    if(D==aData[dd]){ //조건문을 걸어 인덱스의 지정값이 입력값과 같은지 비교
+                    if(D==aData[dd]){ //dd가 aData라는 배열을 순회하는 인덱스의 값을 D와 같은지 비교하라는 이프문
                     aData.splice(dd,1); //배열에 splice걸어서 (인덱스자리,1개삭제)
                     break;
                     }
@@ -30,6 +30,7 @@ sap.ui.define([
             this.getView().byId("input2").setValue(aData);
             console.log(aData);
         },
+
         vSearch(){
             let D
             D = this.getView().byId("input").getValue();
@@ -46,8 +47,8 @@ sap.ui.define([
             if(flag==0){
                 MessageToast.show("Data not found")
             }
-        
         },
+        
         onPress(){
             let O, B= 0;
             O = this.getView().byId("text3").getValue();

@@ -7,11 +7,6 @@ sap.ui.define([
     return Controller.extend("code.cl3.day1ui501.controller.Day1View01", {
         onInit() {
         },
-
-        onhello() {
-            // 얼러트 경고창으로 헬로를 띄우는 함수
-
-        },
         oncheck() {
             // 변수 선언
             let vScore;

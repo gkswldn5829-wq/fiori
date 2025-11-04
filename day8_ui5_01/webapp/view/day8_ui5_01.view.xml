@@ -1,4 +1,4 @@
-<mvc:View controllerName="code.cl3.day8ui501.controller.day8_ui5_01"
+<mvc:View xmlns:mdc="sap.ui.mdc" controllerName="code.cl3.day8ui501.controller.day8_ui5_01"
     xmlns:mvc="sap.ui.core.mvc"
     xmlns="sap.m"
     xmlns:t="sap.ui.table"
@@ -21,7 +21,6 @@
                     selectionMode="MultiToggle"
                     paste="onPaste"
                     ariaLabelledBy="title"
-                    visibleRowCountMode="Auto"
                     >
                         <t:extension>
                             <OverflowToolbar style="Standard">
@@ -157,9 +156,9 @@
                             class="sapUiSmallMargin"
                 >
                     <items>
-                        <mc:InteractiveLineChart    precedingPoint="15" 
-                                                    succeedingPoint="89"
-                                                    displayedPoints="5"
+                        <mc:InteractiveLineChart    precedingPoint="40" 
+                                                    succeedingPoint="100"
+                                                    displayedPoints="8"
                                                     points="{server3>/ProfitSet}"
                         >
                             <mc:points>
@@ -172,5 +171,21 @@
                     </items>    
                 </FlexBox>
         </HBox>
+        <VBox >
+            <ToolbarSpacer width="100px" />
+        </VBox>
+            <Panel headerText="막대 차트"
+            >
+                <mc:InteractiveBarChart labelWidth="10%"
+                                        selectionChanged="selectionChanged"
+                                        displayedBars="8"
+                                        bars="{server3>/ProfitSet}"
+                                        >
+                    <mc:bars>
+                        <mc:InteractiveBarChartBar label="{server3>Prdnm}" value="{=parseFloat(${server3>Profit})}"/>
+                    </mc:bars>
+                </mc:InteractiveBarChart>
+            </Panel>
+        <VBox width="50px" />
     </Page>
 </mvc:View>

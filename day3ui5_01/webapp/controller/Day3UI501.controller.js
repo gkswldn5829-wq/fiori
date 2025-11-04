@@ -77,11 +77,12 @@ sap.ui.define([
                     console.log(number+"x"+"="+number*g)
                 g++
                 }
-        } 
+            } 
             else{
                 MessageToast.show("2~9사이의 정수를 입력해주세요")
             }
         },
+
         onDo(){
             let baba
             baba=parseInt(this.getView().byId("do").getValue());
@@ -91,40 +92,40 @@ sap.ui.define([
                     console.log(baba+"x"+"="+baba*B)
                     B++
                 } while(B<=9);
-        }   else{
+            }   else{
                 MessageToast.show("2와9사이의 정수를 입력해주세요")
-        }
+                }
 
         },
-        // onChange(){
-        //     // var vIcon;
-        //     // vIcon=this.getView().byId("btrl").getText(); //VIew의 Text로부터 데이터를 get 한다.
-
-        //     // if(vIcon=="save"){ //만약 내가 가져온 아이콘의 텍스트가 save라고 한다면! =>조건식
-        //     //     this.getView().byId("btrl").setText("button");
-        //     //     this.getView().byId("btrl").setIcon("sap-icon://accept");
-        //     // }else{
-        //     //     this.getView().byId("btrl").setText("save"); //만약 버튼에 세이브라는 텍스트가 없다면 세이브라는 텍스트를 내보내라
-        //     //     this.getView().byId("btrl").setIcon("sap-icon://add");
-        //     // }
-
-        //     //버튼의 텍스트를 바꾼다.
-            
-        // },
         onChange(){
-            let vText
-            vText=this.getView().byId("btrl").getText();
-            switch (vText) {
-                case "Button":
-                    vText="Save"
-                    break;
-            
-                default:
-                    vText="Button"
-                    break;
+            var vIcon;
+            vIcon=this.getView().byId("btrl").getText(); //VIew의 Text로부터 데이터를 get 한다.
+
+            if(vIcon=="save"){ //만약 내가 가져온 아이콘의 텍스트가 save라고 한다면! =>조건식
+                this.getView().byId("btrl").setText("button");
+                this.getView().byId("btrl").setIcon("sap-icon://accept");
+            }else{
+                this.getView().byId("btrl").setText("save"); //만약 버튼에 세이브라는 텍스트가 없다면 세이브라는 텍스트를 내보내라
+                this.getView().byId("btrl").setIcon("sap-icon://add");
             }
-            this.getView().byId("btrl").setText(vText);
-        }
+
+           // 버튼의 텍스트를 바꾼다.
+            
+        },
+        // onChange(){ //버튼을 누를 때마다 버튼의 텍스트가 바뀌는 버튼
+        //     let vText
+        //     vText=this.getView().byId("btrl").getText();
+        //     switch (vText) {
+        //         case "Button":
+        //             vText="Save"
+        //             break;
+            
+        //         default:
+        //             vText="Button"
+        //             break;
+        //     }
+        //     this.getView().byId("btrl").setText(vText);
+        // }
 
     });
 });

@@ -27,13 +27,14 @@
             </HBox>
 
             <HBox >
-                <Input id="aval1" width="70px" />
+                <Input id="aval1" width="150px" />
                 <!-- <Input id="aval2" width="70px" /> -->
                 <Button text="Append" press="onAppend"/>
                 <Button text="Shift(Del)" press="onShift"/>
                 <Button text="pop(pop)" press="onPop"/>
                 <Button text="length" press="onLength"/>
                 <Button text="splice" press="onSplice"/>
+                <Input id="aval2" width="150px" />
             </HBox>
             <HBox >
                 <Input id="text1" width="50px"/>
