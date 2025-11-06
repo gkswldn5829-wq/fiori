@@ -14,20 +14,20 @@ sap.ui.define([
                     { Aircd: "KA", Airline: "Korean Airline", Url: "http/어쩌고/저쩌고2", Curr:"KOR" },
                     { Aircd: "LH", Airline: "Luft hanza", Url: "http/어쩌고/저쩌고3", Curr:"LHA" }
                 ]
-            }
+            };
             let oModel5 = new JSONModel(oData);
 
             this.getView().setModel(oModel5,"air");
 
             // Import JSOMModel from file
-            var oModel = new JSONModel("/Data/ui5.json")
+            var oModel = new JSONModel("/Data/ui5.json");
             // Set Json model
-            this.getView().setModel(oModel,"file")
+            this.getView().setModel(oModel,"file");
 
-            let vModel = new JSONModel("/Data/ui5_02.json")
-            let vModel2 = new JSONModel("/Data/ui5_03.json")
-            this.getView().setModel(vModel,"live")
-            this.getView().setModel(vModel2,"fail")
+            let vModel = new JSONModel("/Data/ui5_02.json");
+            let vModel2 = new JSONModel("/Data/ui5_03.json");
+            this.getView().setModel(vModel,"live");
+            this.getView().setModel(vModel2,"fail");
 
             // let oData = {
             //     labelSet : {

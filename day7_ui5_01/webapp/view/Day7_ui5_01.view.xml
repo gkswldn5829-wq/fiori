@@ -89,8 +89,8 @@
             <Panel  class="sapUiResponsiveMargin" width="auto">
 
                 <viz:VizFrame   uiConfig="{applicationSet:'fiori'}"
-                                height='30rem' 
-                                width="30rem" 
+                                height='10rem' 
+                                width="10rem" 
                                 vizType='donut'
                                 vizProperties="{ title: {text : 'Air fare', visible : true}}">
 
@@ -110,18 +110,20 @@
                     <viz:feeds>
                        <viz.feeds:FeedItem  uid="color"
                                             type="Dimension"
-                                            values="Card Name" />
+                                            values="Card Name"
+                        />
                         <viz.feeds:FeedItem uid="size"
                                             type="Measure"
-                                            values="Price" />
+                                            values="Price"
+                        />
                     </viz:feeds>
                     <viz:dependents>
                         <viz:Popover id="idPopOve2"/>
                     </viz:dependents>
 
                 </viz:VizFrame>
-
             </Panel>
+
             <Panel class="sapUiResponsiveMargin" width="auto">
                 <viz:VizFrame   uiConfig="{applicationSet:'fiori'}"
                                 height='30rem' 

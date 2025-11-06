@@ -21,6 +21,7 @@ sap.ui.define([
                     text2 : "Accept",
                     icon : "sap-icon://accessibility"
                 },
+
                 Test : {
                     aa : "UI5패널",
                     wi : "300px",
@@ -37,6 +38,7 @@ sap.ui.define([
             }
 
             let oData2 ={
+
                 Test : {
                     aa : "UI5패널",
                     wi : "300px",
@@ -49,6 +51,7 @@ sap.ui.define([
                     hm : "Human Resource",
                     hr : "HR모듈"
                 }
+                
             };
             
             let model = new JSONModel(oData); //데이터를 JSONModel 생산자로 감싸서 모델 변수에 넣음

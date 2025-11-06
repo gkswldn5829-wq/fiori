@@ -50,30 +50,27 @@ sap.ui.define([
         },
         
         onPress(){
-            let O, B= 0;
+            let O
             O = this.getView().byId("text3").getValue();
                 for(let Z of aAirline){
                     if(O=="KA"){
                         console.log("Korea Air");
                         MessageToast.show("Korea Air");
-                        B = 1;
                         break;
                     }else if(O=="DL"){
                         console.log("Delta Air");
                         MessageToast.show("Delta Air");
-                        B = 1;
                         break;
                     }else if(O=="QA"){
                         console.log("Qatar Air");
                         MessageToast.show("Qatar Air");
-                        B = 1;
+                        break;
+                    }else{
+                        MessageToast.show("un match")
                         break;
                     }
                 }
-                    if(B==0){
-                    console.log("Nothing")
-                    MessageToast.show("Nothing");
-                    }
+
         },
         onPress2(){
             let B

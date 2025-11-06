@@ -14,7 +14,6 @@
                         rows="{server2>/airSet}"
                         filter="filterPrice"
                         ariaLabelledBy="title"
-                        visibleRowCountMode="Auto"
                         width="auto"
             >
                 <t:extension>
