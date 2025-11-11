@@ -60,11 +60,11 @@ sap.ui.define([
                 }
         },
         array(){
-            let result =1 //결과값을 저장할 변수 선언, 초기값 부여
+            let result = 1; //결과값을 저장할 변수 선언, 초기값 부여
             var vData = [10,20,30,40,50]; //배열 선언
             for(let i of vData){ //배열의 값을 추출하는 for(of) 반복문 선언
                 result = result*i //반복문을 돌며 배열의 값이 곱해질때마다 result에 저장되는 로직을 for 문 안쪽에 코딩
-            }
+            };
             this.getView().byId("id4").setValue(result); //결과값을 id4를 가진 텍스트로 내보냄 
         }
     });

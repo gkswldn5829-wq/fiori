@@ -3,7 +3,9 @@
     xmlns="sap.m">
     <Page id="page" title="{i18n>title}">
         <Panel  headerText="문제 1번" 
-                width="400px" >
+                width="400px" 
+                class="sapUiSmallMargin"
+        >
             <HBox >
                 <Input id="id" description="피오리입력창입니다."/>
             </HBox>
@@ -15,18 +17,20 @@
     <Bar class="sapUiSmallMargin" />
 
         <Panel  headerText="문제 2번"
-                width="300px"
+                width="360px"
+                class="sapUiSmallMargin"
         >
             <HBox >
-                <Button text="for" press="onFor" type="Unstyled" width="80px"/>
-                <Button text="while" press="onWhile" type="Unstyled" width="80px" />
-                <Button text="for+while" press="onForWhile" type="Unstyled" width="80px" />
+                <Button text="for" press="onFor" type="Unstyled" width="80px" class="sapUiSmallMargin" />
+                <Button text="while" press="onWhile" type="Unstyled" width="80px" class="sapUiSmallMargin" />
+                <Button text="for+while" press="onForWhile" type="Unstyled" width="80px" class="sapUiSmallMargin" />
             </HBox>
         </Panel>
 
     <Bar class="sapUiSmallMargin" />
         <Panel  headerText="문제 3번"
                 width="180px"
+                class="sapUiSmallMargin"
         >
             <VBox >
                 <Input id="Number" description="단 입력"/>

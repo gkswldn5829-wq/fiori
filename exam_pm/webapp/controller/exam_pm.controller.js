@@ -72,8 +72,10 @@ sap.ui.define([
         },
         onPress(){
             for(let A of vArray){
-                console.log(A); //전역함수 배열의 값을 콘솔로그에 나타내기 위해 반복문 for (of) 으로 배열 데이터 값 A에 저장 후 콘솔로그로 A나타냄
-             }
+                console.log("vArray의 player :"+A.player); //전역함수 배열의 값을 콘솔로그에 나타내기 위해 반복문 for (of) 으로 배열 데이터 값 A에 저장 후 콘솔로그로 A나타냄
+                console.log("vArray의 Team :"+A.Team) //전역함수 배열 객체에서 뽑아낸 값에서 team 속성에 해당하는 값을 콘솔로그에 나타냄
+                console.log("---------------------------")
+            }
         },
         onSearch(E){
             let array = []; //필터링 객체를 저장하기 위한 배열 변수 선언
@@ -93,7 +95,7 @@ sap.ui.define([
         },
         setNumber(V) { //계산기 버튼을 눌러서 받게될 매개변수 값을 V로 받음
 
-            if(V == ""){  //계산기 버튼 값이 V에 담겨 들어오게 된값이 공백값일때 발동하는 조건문 
+            if(V == ""){  //계산기 버튼 값이 V에 담겨 들어오게 된 값이 공백값일때 발동하는 조건문 
                 calcul = ""; //계산값 공백
                 result = ""; //결과값 공백
                 this.getView().byId("text").setValue(""); //인풋 아이디가 text인 곳에 공백을 내보내는 코드
