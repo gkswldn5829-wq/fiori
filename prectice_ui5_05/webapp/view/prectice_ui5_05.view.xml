@@ -1,4 +1,5 @@
-<mvc:View xmlns:data="sap.viz.ui5.data" controllerName="code.cl3.precticeui505.controller.prectice_ui5_05"
+<mvc:View 
+    xmlns:data="sap.viz.ui5.data" controllerName="code.cl3.precticeui505.controller.prectice_ui5_05"
     xmlns:mvc="sap.ui.core.mvc"
     xmlns="sap.m"
     xmlns:t="sap.ui.table"
